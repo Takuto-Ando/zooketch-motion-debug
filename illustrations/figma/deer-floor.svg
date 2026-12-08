@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 874" width="402" height="874" fill="none" preserveAspectRatio="none"><defs><filter id="filter6_f_1022_18376" x="-157.4" y="144.6" width="712.8" height="554.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feGaussianBlur stdDeviation="45.7" result="effect1_foregroundBlur_1022_18376" />
+</filter>
+</defs><g filter="url(#filter6_f_1022_18376)"><ellipse cx="199" cy="422" rx="265" ry="186" fill="#E4D4BB" /></g></svg>
