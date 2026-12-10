@@ -1,0 +1,1 @@
+import{a as e}from"./replica-main-COK0lTZD.js";const t=[1,2,3,4],s=t.length;function l({step:a}){return e("div",{className:"design3-tutorial-progress",role:"img","aria-label":`チュートリアル ${a} / ${t.length}`,children:t.map(r=>e("span",{"aria-current":r===a?"step":void 0,"data-reached":r<=a||void 0},r))})}export{l as T,s as t};

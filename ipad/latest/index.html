@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ズーケッチ</title>
+<a href="/zooketch-motion-debug/ipad/">ズーケッチを開く</a>
+<script>
+(async () => {
+  const start = new URL("/zooketch-motion-debug/ipad/", location.origin);
+  try {
+    const registration = await navigator.serviceWorker?.getRegistration(start.href);
+    if (registration?.scope === start.href) await registration.unregister();
+  } finally {
+    start.search = location.search;
+    start.hash = location.hash;
+    location.replace(start);
+  }
+})().catch(() => {});
+</script>
+</html>
